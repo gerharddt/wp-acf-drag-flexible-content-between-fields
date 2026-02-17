@@ -1,5 +1,5 @@
-=== Classic Editor ===
-Contributors: gerhard
+=== ACF Drag Flexible Content Between Fields ===
+Contributors: gerharddt
 Tags: acf, flexible content, drag and drop, field ordering
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
